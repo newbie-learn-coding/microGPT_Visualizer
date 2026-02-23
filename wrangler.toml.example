@@ -1,0 +1,5 @@
+name = "microgpt-visualizer"
+compatibility_date = "2025-01-01"
+
+# Do NOT put account_id here — use env var CLOUDFLARE_ACCOUNT_ID instead
+# pages_build_output_dir = "out"
